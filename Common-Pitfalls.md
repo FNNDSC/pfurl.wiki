@@ -9,7 +9,7 @@ export HOST_IP=$(ip route | grep -v docker | awk '{if(NF==11) print $9}')
 ```
 
 ```bash
-docker run --rm fnndsc/pfurl pfurl.py --http ${HOST_IP}:5005/api/v1/cmd ... 
+docker run --rm fnndsc/pfurl --http ${HOST_IP}:5005/api/v1/cmd ... 
 ```
 
 # HTTP Proxy
